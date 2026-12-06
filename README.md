@@ -13,7 +13,7 @@ Every model has its own folder with:
 
 | # | Model | Status |
 |---|-------|--------|
-| 1 | Linear Regression | planned |
+| 1 | [Linear Regression](mlfromscratch/linear_regression/) | done |
 | 2 | Logistic Regression | planned |
 | 3 | Decision Tree Regressor | planned |
 | 4 | Decision Tree Classifier | planned |
