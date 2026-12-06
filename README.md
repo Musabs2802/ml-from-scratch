@@ -15,7 +15,7 @@ Every model has its own folder with:
 |---|-------|--------|
 | 1 | [Linear Regression](mlfromscratch/linear_regression/) | done |
 | 2 | [Logistic Regression](mlfromscratch/logistic_regression/) | done |
-| 3 | Decision Tree Regressor | planned |
+| 3 | [Decision Tree Regressor](mlfromscratch/decision_tree_regressor/) | done |
 | 4 | Decision Tree Classifier | planned |
 | 5 | Random Forest Regressor | planned |
 | 6 | Random Forest Classifier | planned |
