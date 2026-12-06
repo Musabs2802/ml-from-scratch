@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=7
+# Optional: enables the parity tests that compare our models with scikit-learn.
+# The models themselves never import scikit-learn.
+scikit-learn>=1.2

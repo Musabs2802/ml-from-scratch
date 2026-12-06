@@ -1,0 +1,25 @@
+# ML From Scratch
+
+Classic machine learning models implemented **from scratch using only NumPy and maths**,
+then trained, tested and evaluated on **real datasets** kept in the [`data/`](data/) folder.
+
+Every model has its own folder with:
+
+- `model.py`: the implementation (readable, commented, scikit-learn-style API)
+- `demo.py`: trains, tests and evaluates the model on real data
+- `README.md`: the theory, including intuition, assumptions, equations and step-by-step calculations
+
+## Roadmap
+
+| # | Model | Status |
+|---|-------|--------|
+| 1 | Linear Regression | planned |
+| 2 | Logistic Regression | planned |
+| 3 | Decision Tree Regressor | planned |
+| 4 | Decision Tree Classifier | planned |
+| 5 | Random Forest Regressor | planned |
+| 6 | Random Forest Classifier | planned |
+| 7 | Naive Bayes Classifier | planned |
+| 8 | KNN Regressor | planned |
+| 9 | KNN Classifier | planned |
+| 10 | PCA | planned |
