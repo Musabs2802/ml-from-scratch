@@ -6,6 +6,7 @@ from .decision_tree_regressor import DecisionTreeRegressor
 from .decision_tree_classifier import DecisionTreeClassifier
 from .random_forest_regressor import RandomForestRegressor
 from .random_forest_classifier import RandomForestClassifier
+from .naive_bayes import GaussianNB, MultinomialNB
 
 __version__ = "0.1.0"
 
@@ -16,4 +17,6 @@ __all__ = [
     "DecisionTreeClassifier",
     "RandomForestRegressor",
     "RandomForestClassifier",
+    "GaussianNB",
+    "MultinomialNB",
 ]

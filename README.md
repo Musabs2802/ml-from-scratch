@@ -19,7 +19,7 @@ Every model has its own folder with:
 | 4 | [Decision Tree Classifier](mlfromscratch/decision_tree_classifier/) | done |
 | 5 | [Random Forest Regressor](mlfromscratch/random_forest_regressor/) | done |
 | 6 | [Random Forest Classifier](mlfromscratch/random_forest_classifier/) | done |
-| 7 | Naive Bayes Classifier | planned |
+| 7 | [Naive Bayes Classifier](mlfromscratch/naive_bayes/) (Gaussian and Multinomial) | done |
 | 8 | KNN Regressor | planned |
 | 9 | KNN Classifier | planned |
 | 10 | PCA | planned |
