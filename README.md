@@ -22,4 +22,4 @@ Every model has its own folder with:
 | 7 | [Naive Bayes Classifier](mlfromscratch/naive_bayes/) (Gaussian and Multinomial) | done |
 | 8 | [KNN Regressor](mlfromscratch/knn_regressor/) | done |
 | 9 | [KNN Classifier](mlfromscratch/knn_classifier/) | done |
-| 10 | PCA | planned |
+| 10 | [PCA](mlfromscratch/pca/) | done |

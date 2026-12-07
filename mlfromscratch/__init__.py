@@ -9,6 +9,7 @@ from .random_forest_classifier import RandomForestClassifier
 from .naive_bayes import GaussianNB, MultinomialNB
 from .knn_regressor import KNNRegressor
 from .knn_classifier import KNNClassifier
+from .pca import PCA
 
 __version__ = "0.1.0"
 
@@ -23,4 +24,5 @@ __all__ = [
     "MultinomialNB",
     "KNNRegressor",
     "KNNClassifier",
+    "PCA",
 ]
